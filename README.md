@@ -1,5 +1,8 @@
 # Aquarius initial airdrop scripts (Python)
 
+> [!IMPORTANT]
+> **No longer maintained.** The code is kept for reference only.
+
 ## Overview 
 
 This repository contains scripts that allow to hold an asset distribution (airdrop) using claimable balance transactions on the Stellar network.
